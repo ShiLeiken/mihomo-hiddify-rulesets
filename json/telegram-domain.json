@@ -1,0 +1,41 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "api.imem.app",
+        "api.swiftgram.app"
+      ],
+      "domain_suffix": [
+        "telegramdownload.com",
+        "cdn-telegram.org",
+        "usercontent.dev",
+        "quiz.directory",
+        "telegram.space",
+        "toncenter.com",
+        "comments.app",
+        "fragment.com",
+        "tdesktop.com",
+        "telegram.dog",
+        "telegram.org",
+        "contest.com",
+        "telegram.me",
+        "telega.one",
+        "telegra.ph",
+        "telesco.pe",
+        "graph.org",
+        "legra.ph",
+        "mbrx.app",
+        "stel.com",
+        "ton.org",
+        "tg.dev",
+        "tx.me",
+        "t.me"
+      ],
+      "domain_keyword": [
+        "nicegram",
+        "telegram"
+      ]
+    }
+  ]
+}

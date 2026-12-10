@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "process_name": [
+        "app.nicegram",
+        "com.exteragram.messenger",
+        "com.iMe.android",
+        "com.radolyn.ayugram",
+        "nekox.messenger",
+        "org.telegram.messenger",
+        "org.telegram.plus",
+        "org.thunderdog.challegram",
+        "telegram-desktop",
+        "Telegram.exe",
+        "tw.nekomimi.nekogram",
+        "xyz.nextalone.nagram"
+      ]
+    },
+    {
+      "package_name": [
+        "app.nicegram",
+        "com.exteragram.messenger",
+        "com.iMe.android",
+        "com.radolyn.ayugram",
+        "nekox.messenger",
+        "org.telegram.messenger",
+        "org.telegram.plus",
+        "org.thunderdog.challegram",
+        "telegram-desktop",
+        "Telegram.exe",
+        "tw.nekomimi.nekogram",
+        "xyz.nextalone.nagram"
+      ]
+    }
+  ]
+}

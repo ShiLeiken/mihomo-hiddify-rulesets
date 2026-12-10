@@ -1,0 +1,60 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "process_name": [
+        "com.bd.nproject",
+        "com.lemon.lvoverseas",
+        "com.ss.android.tt.creator",
+        "com.ss.android.ugc.tiktok.lite",
+        "com.ss.android.ugc.tiktok.pro",
+        "com.ss.android.ugc.trill",
+        "com.tiktok.lite.go",
+        "com.tiktokshop.seller",
+        "com.zhiliaoapp.musically",
+        "com.zhiliaoapp.musically.go"
+      ]
+    },
+    {
+      "package_name": [
+        "com.bd.nproject",
+        "com.lemon.lvoverseas",
+        "com.ss.android.tt.creator",
+        "com.ss.android.ugc.tiktok.lite",
+        "com.ss.android.ugc.tiktok.pro",
+        "com.ss.android.ugc.trill",
+        "com.tiktok.lite.go",
+        "com.tiktokshop.seller",
+        "com.zhiliaoapp.musically",
+        "com.zhiliaoapp.musically.go"
+      ]
+    },
+    {
+      "type": "logical",
+      "mode": "and",
+      "rules": [
+        {
+          "type": "logical",
+          "mode": "or",
+          "rules": [
+            {
+              "process_name": [
+                "com.zhiliaoapp.musically"
+              ]
+            },
+            {
+              "package_name": [
+                "com.zhiliaoapp.musically"
+              ]
+            }
+          ]
+        },
+        {
+          "domain_suffix": [
+            "pstatp.com"
+          ]
+        }
+      ]
+    }
+  ]
+}

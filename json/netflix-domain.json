@@ -1,0 +1,46 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "e13252.dscg.akamaiedge.net",
+        "h-netflix.online-metrix.net"
+      ],
+      "domain_suffix": [
+        "netflix.com.edgesuite.net",
+        "netflixinvestor.com",
+        "netflixtechblog.com",
+        "netflixstudios.com",
+        "netflix.com.au",
+        "netflix.com.br",
+        "netflix.com.mx",
+        "nflxsearch.net",
+        "netflix.co.jp",
+        "netflix.co.nz",
+        "netflix.co.uk",
+        "nflxvideo.net",
+        "netflix.com",
+        "netflix.net",
+        "nflxext.com",
+        "nflximg.com",
+        "nflximg.net",
+        "flxvpn.net",
+        "netflix.ca",
+        "netflix.de",
+        "netflix.es",
+        "netflix.in",
+        "netflix.nl",
+        "netflix.pt",
+        "nflxso.net",
+        "fast.com"
+      ],
+      "domain_keyword": [
+        "apiproxy-device-prod-nlb-",
+        "apiproxy-website-nlb-prod-",
+        "dualstack.apiproxy-",
+        "dualstack.ichnaea-web-",
+        "netflixdnstest"
+      ]
+    }
+  ]
+}

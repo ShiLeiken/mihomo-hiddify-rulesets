@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "process_name": [
+        "com.spotify.kids",
+        "com.spotify.music",
+        "com.spotify.s4a",
+        "com.spotify.tv.android",
+        "com.whosampled",
+        "fm.anchor.android"
+      ]
+    },
+    {
+      "package_name": [
+        "com.spotify.kids",
+        "com.spotify.music",
+        "com.spotify.s4a",
+        "com.spotify.tv.android",
+        "com.whosampled",
+        "fm.anchor.android"
+      ]
+    }
+  ]
+}

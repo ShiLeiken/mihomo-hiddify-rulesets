@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "process_name": [
+        "com.instagram.android",
+        "com.instagram.barcelona",
+        "com.instagram.basel",
+        "com.instagram.lite"
+      ]
+    },
+    {
+      "package_name": [
+        "com.instagram.android",
+        "com.instagram.barcelona",
+        "com.instagram.basel",
+        "com.instagram.lite"
+      ]
+    }
+  ]
+}

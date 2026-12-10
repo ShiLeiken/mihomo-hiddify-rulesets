@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "process_name": [
+        "ai.x.grok",
+        "com.twitter.android",
+        "com.x.android.lite"
+      ]
+    },
+    {
+      "package_name": [
+        "ai.x.grok",
+        "com.twitter.android",
+        "com.x.android.lite"
+      ]
+    }
+  ]
+}

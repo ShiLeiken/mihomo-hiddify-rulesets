@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "process_name": [
+        "com.facebook.katana",
+        "com.facebook.lite",
+        "com.facebook.orca",
+        "com.facebook.pages.app",
+        "com.facebook.stella",
+        "com.instagram.android",
+        "com.instagram.barcelona",
+        "com.instagram.basel",
+        "com.instagram.lite",
+        "com.oculus.twilight",
+        "com.whatsapp",
+        "com.whatsapp.w4b"
+      ]
+    },
+    {
+      "package_name": [
+        "com.facebook.katana",
+        "com.facebook.lite",
+        "com.facebook.orca",
+        "com.facebook.pages.app",
+        "com.facebook.stella",
+        "com.instagram.android",
+        "com.instagram.barcelona",
+        "com.instagram.basel",
+        "com.instagram.lite",
+        "com.oculus.twilight",
+        "com.whatsapp",
+        "com.whatsapp.w4b"
+      ]
+    }
+  ]
+}

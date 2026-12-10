@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "mediabrowser.tv",
+        "uhdnow.online",
+        "fileball.app",
+        "firecore.com",
+        "mb3admin.com",
+        "okaapps.com",
+        "afusekt.cn",
+        "emby.media",
+        "uhdnow.com",
+        "uhdgo.com",
+        "inch.red",
+        "emby.tv"
+      ]
+    }
+  ]
+}

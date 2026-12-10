@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "process_name": [
+        "com.abc.abcnews",
+        "com.disney.disneyplus",
+        "com.espn.score_center",
+        "com.hulu.livingroomplus",
+        "com.hulu.plus"
+      ]
+    },
+    {
+      "package_name": [
+        "com.abc.abcnews",
+        "com.disney.disneyplus",
+        "com.espn.score_center",
+        "com.hulu.livingroomplus",
+        "com.hulu.plus"
+      ]
+    }
+  ]
+}

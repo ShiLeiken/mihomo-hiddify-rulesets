@@ -1,0 +1,43 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "cms-twdigitalassets.com",
+        "twitterflightschool.com",
+        "twitter.map.fastly.net",
+        "twittercommunity.com",
+        "ads-twitter.com",
+        "cursor-cdn.com",
+        "grokipedia.com",
+        "twitterinc.com",
+        "twitterstat.us",
+        "cursorapi.com",
+        "tweetdeck.com",
+        "cursorvm.com",
+        "periscope.tv",
+        "grokbot.com",
+        "twitpic.com",
+        "twitter.biz",
+        "twitter.com",
+        "twtrdns.net",
+        "cursor.com",
+        "twitter.jp",
+        "cursor.sh",
+        "twimg.com",
+        "twttr.com",
+        "twttr.net",
+        "twvid.com",
+        "grok.com",
+        "pscp.tv",
+        "vine.co",
+        "x.com",
+        "t.co",
+        "x.ai"
+      ],
+      "domain_keyword": [
+        "twitter"
+      ]
+    }
+  ]
+}

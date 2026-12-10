@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "process_name": [
+        "ai.x.grok"
+      ]
+    },
+    {
+      "package_name": [
+        "ai.x.grok"
+      ]
+    }
+  ]
+}

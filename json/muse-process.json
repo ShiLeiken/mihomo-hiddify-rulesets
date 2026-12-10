@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "process_name": [
+        "com.facebook.stella"
+      ]
+    },
+    {
+      "package_name": [
+        "com.facebook.stella"
+      ]
+    }
+  ]
+}

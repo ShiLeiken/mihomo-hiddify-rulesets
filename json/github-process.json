@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "process_name": [
+        "com.github.android",
+        "GitHub Desktop",
+        "GitHubDesktop.exe"
+      ]
+    },
+    {
+      "package_name": [
+        "com.github.android",
+        "GitHub Desktop",
+        "GitHubDesktop.exe"
+      ]
+    }
+  ]
+}

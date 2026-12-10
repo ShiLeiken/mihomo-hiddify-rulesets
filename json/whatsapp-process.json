@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "process_name": [
+        "com.whatsapp",
+        "com.whatsapp.w4b"
+      ]
+    },
+    {
+      "package_name": [
+        "com.whatsapp",
+        "com.whatsapp.w4b"
+      ]
+    }
+  ]
+}

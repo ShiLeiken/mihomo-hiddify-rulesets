@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "process_name": [
+        "com.google.android.apps.bard",
+        "com.google.android.apps.labs.language.tailwind"
+      ]
+    },
+    {
+      "package_name": [
+        "com.google.android.apps.bard",
+        "com.google.android.apps.labs.language.tailwind"
+      ]
+    }
+  ]
+}

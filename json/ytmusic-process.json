@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "process_name": [
+        "com.google.android.apps.youtube.music"
+      ]
+    },
+    {
+      "package_name": [
+        "com.google.android.apps.youtube.music"
+      ]
+    }
+  ]
+}

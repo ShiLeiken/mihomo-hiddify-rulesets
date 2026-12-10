@@ -1,0 +1,46 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "audio4-ak-spotify-com.akamaized.net",
+        "cdn-spotify-experiments.conductrics.com",
+        "heads-ak-spotify-com.akamaized.net",
+        "spotify.map.fastly.net"
+      ],
+      "domain_suffix": [
+        "heads4-ak-spotify-com.akamaized.net",
+        "audio-ak-spotify-com.akamaized.net",
+        "spotify-com.akamaized.net",
+        "spotify.com.edgesuite.net",
+        "spotify-everywhere.com",
+        "spotifyforvendors.com",
+        "spotifyforbrands.com",
+        "spotifynewsroom.jp",
+        "lifeatspotify.com",
+        "spotifycharts.com",
+        "spotify.app.link",
+        "spotifycodes.com",
+        "spotifyjobs.com",
+        "confidence.dev",
+        "spotify.design",
+        "spotifycdn.com",
+        "spotifycdn.net",
+        "spotilocal.com",
+        "whosampled.com",
+        "byspotify.com",
+        "tospotify.com",
+        "megaphone.fm",
+        "spotify.link",
+        "spotify.com",
+        "anchor.fm",
+        "pscdn.co",
+        "spoti.fi",
+        "scdn.co"
+      ],
+      "domain_keyword": [
+        "spotify"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "process_name": [
+        "com.netflix.mediaclient",
+        "com.netflix.ninja",
+        "com.netflix.Speedtest"
+      ]
+    },
+    {
+      "package_name": [
+        "com.netflix.mediaclient",
+        "com.netflix.ninja",
+        "com.netflix.Speedtest"
+      ]
+    }
+  ]
+}

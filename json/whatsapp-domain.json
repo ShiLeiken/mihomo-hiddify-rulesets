@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "whatsappbrand.com",
+        "whatsapp.info",
+        "whatsapp.biz",
+        "whatsapp.com",
+        "whatsapp.net",
+        "whatsapp.org",
+        "whatsapp.cc",
+        "whatsapp.tv",
+        "wa.me"
+      ]
+    }
+  ]
+}

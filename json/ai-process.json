@@ -1,0 +1,41 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "process_name": [
+        "ai.character.app",
+        "ai.mainfunc.genspark",
+        "ai.mistral.chat",
+        "ai.perplexity.app.android",
+        "com.aisense.otter",
+        "com.anthropic.claude",
+        "com.microsoft.copilot",
+        "com.openai.chatgpt",
+        "com.poe.android",
+        "com.replit.app",
+        "com.runwayml.prod",
+        "com.suno.android",
+        "io.elevenlabs.readerapp",
+        "tech.butterfly.app"
+      ]
+    },
+    {
+      "package_name": [
+        "ai.character.app",
+        "ai.mainfunc.genspark",
+        "ai.mistral.chat",
+        "ai.perplexity.app.android",
+        "com.aisense.otter",
+        "com.anthropic.claude",
+        "com.microsoft.copilot",
+        "com.openai.chatgpt",
+        "com.poe.android",
+        "com.replit.app",
+        "com.runwayml.prod",
+        "com.suno.android",
+        "io.elevenlabs.readerapp",
+        "tech.butterfly.app"
+      ]
+    }
+  ]
+}
