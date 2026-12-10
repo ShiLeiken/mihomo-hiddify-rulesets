@@ -1,0 +1,77 @@
+name: Update rule sets
+
+on:
+  schedule:
+    # 每天 08:23（北京时间），在上游 08:00 每日巡检之后
+    - cron: '23 0 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/update.yml'
+      - 'scripts/**'
+      - 'LICENSE'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-rule-sets
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Run tests, fetch upstream snapshot, convert rules
+        run: |
+          python3 -B -m unittest discover -s scripts
+          git clone --quiet --depth 1 \
+            https://github.com/PuthsenTaylor/Mihomo-RuleSets.git "$RUNNER_TEMP/upstream"
+          python3 scripts/convert.py "$RUNNER_TEMP/upstream" "$RUNNER_TEMP/output" \
+            --repo "$GITHUB_REPOSITORY"
+
+      - name: Compile and read back every rule set
+        working-directory: ${{ runner.temp }}
+        run: |
+          package=sing-box-1.11.15-linux-amd64
+          curl -fsSL --retry 3 \
+            "https://github.com/SagerNet/sing-box/releases/download/v1.11.15/$package.tar.gz" \
+            -o compiler.tar.gz
+          echo '950af37eb2d7e55dddae34a18411cd617303fd99d2dc75bc76b6dd9fcd97d9c5  compiler.tar.gz' \
+            | sha256sum --check
+          tar -xzf compiler.tar.gz "$package/sing-box"
+          mkdir -p output/srs
+          for source in output/json/*.json; do
+            name=$(basename "$source" .json)
+            "$package/sing-box" rule-set compile --output "output/srs/$name.srs" "$source"
+            "$package/sing-box" rule-set decompile --output "check-$name.json" "output/srs/$name.srs"
+          done
+
+      - name: Publish changed rules to release
+        run: |
+          cp LICENSE "$RUNNER_TEMP/output/LICENSE"
+          previous=$(git ls-remote --heads origin refs/heads/release)
+          if [[ -n "$previous" ]]; then
+            git fetch --depth 1 origin refs/heads/release
+            git switch -C release FETCH_HEAD
+          else
+            git switch --orphan release
+          fi
+          cp -R "$RUNNER_TEMP/output/." .
+          git add json srs import LICENSE
+          if git diff --cached --quiet; then
+            echo "Rule sets are already up to date."
+            exit 0
+          fi
+          upstream=$(git -C "$RUNNER_TEMP/upstream" rev-parse HEAD)
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Update rule sets from PuthsenTaylor/Mihomo-RuleSets@$upstream"
+          git push origin HEAD:refs/heads/release

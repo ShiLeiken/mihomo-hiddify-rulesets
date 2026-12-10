@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>Mihomo-RuleSets → Hiddify 导入助手</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 760px; margin: 2rem auto; padding: 0 1rem; }
+  h1 { font-size: 1.3rem; }
+  .item { padding: .35rem 0; border-bottom: 1px solid #eee; }
+  label { cursor: pointer; }
+  .out { display: inline-block; font-size: .8rem; color: #fff; border-radius: 4px;
+         padding: 0 .4em; margin-left: .5em; background: #4a7cf7; }
+  .out.direct { background: #2ea44f; }
+  button { padding: .5rem 1.2rem; margin: 1rem .5rem 0 0; cursor: pointer; }
+  textarea { width: 100%; height: 8rem; margin-top: 1rem; font-size: .75rem; }
+  .hint { color: #666; font-size: .85rem; line-height: 1.6; }
+</style>
+</head>
+<body>
+<h1>Mihomo-RuleSets → Hiddify 导入助手</h1>
+<p class="hint">勾选需要的规则组，选择下载地址来源，然后「复制规则 JSON」并在 Hiddify
+<b>设置 → 路由 → ⚠⋮</b> 菜单选<b>「从剪贴板导入规则」</b>；或「下载 JSON」后用<b>「从文件导入规则」</b>。
+远程 SRS 会按 Hiddify 自己的周期自动刷新，只需导入一次。<br>
+⚠ 导入会替换现有自定义路由列表（保留节点订阅），如需备份请先在同一菜单「保存规则到文件」。
+内置规则已按 Hiddify 默认开关放在末尾（局域网与地区直连开启，系统服务直连与广告拦截关闭）。</p>
+<p class="hint">
+  <label><input type="radio" name="src" value="raw" checked> GitHub Raw</label>
+  <label><input type="radio" name="src" value="cdn"> jsDelivr 加速</label>
+</p>
+<div id="groups"></div>
+<button onclick="copyJson()">复制规则 JSON</button>
+<button onclick="downloadJson()">下载 JSON</button>
+<textarea id="out" readonly placeholder="生成的规则 JSON 会显示在这里"></textarea>
+<script>
+const DATA = {"repo": "ShiLeiken/mihomo-hiddify-rulesets", "branch": "release", "groups": [{"label": "局域网直连 · LAN", "outbound": "direct", "enabled": true, "files": ["lan-domain", "lan-ip"]}, {"label": "YouTube 独立集（可选）", "outbound": "proxy", "enabled": false, "files": ["youtube-process", "youtube-domain"]}, {"label": "Gemini 独立集（可选）", "outbound": "proxy", "enabled": false, "files": ["gemini-process", "gemini-domain"]}, {"label": "YouTube Music 独立集（可选）", "outbound": "proxy", "enabled": false, "files": ["ytmusic-process", "ytmusic-domain"]}, {"label": "Spotify 代理", "outbound": "proxy", "enabled": true, "files": ["spotify-process", "spotify-domain", "spotify-ip"]}, {"label": "Google 代理", "outbound": "proxy", "enabled": true, "files": ["google-process", "google-domain", "google-ip"]}, {"label": "Apple 代理", "outbound": "proxy", "enabled": true, "files": ["apple-process", "apple-domain", "apple-ip"]}, {"label": "Netflix 代理", "outbound": "proxy", "enabled": true, "files": ["netflix-process", "netflix-domain", "netflix-ip"]}, {"label": "Disney 代理", "outbound": "proxy", "enabled": true, "files": ["disney-process", "disney-domain"]}, {"label": "Emby 代理", "outbound": "proxy", "enabled": true, "files": ["emby-process", "emby-domain"]}, {"label": "TikTok 代理", "outbound": "proxy", "enabled": true, "files": ["tiktok-process", "tiktok-domain"]}, {"label": "Telegram 代理", "outbound": "proxy", "enabled": true, "files": ["telegram-process", "telegram-domain", "telegram-ip"]}, {"label": "Instagram 独立集（可选）", "outbound": "proxy", "enabled": false, "files": ["instagram-process", "instagram-domain"]}, {"label": "WhatsApp 独立集（可选）", "outbound": "proxy", "enabled": false, "files": ["whatsapp-process", "whatsapp-domain"]}, {"label": "Muse（Meta AI）独立集（可选）", "outbound": "proxy", "enabled": false, "files": ["muse-process", "muse-domain"]}, {"label": "Meta 代理", "outbound": "proxy", "enabled": true, "files": ["meta-process", "meta-domain", "meta-ip"]}, {"label": "Grok 独立集（可选）", "outbound": "proxy", "enabled": false, "files": ["grok-process", "grok-domain"]}, {"label": "Twitter 代理", "outbound": "proxy", "enabled": true, "files": ["twitter-process", "twitter-domain", "twitter-ip"]}, {"label": "AI 代理", "outbound": "proxy", "enabled": true, "files": ["ai-process", "ai-domain", "ai-ip"]}, {"label": "国内直连 · Domestic-Direct", "outbound": "direct", "enabled": true, "files": ["domestic-direct-process", "domestic-direct-domain", "domestic-direct-ip"]}, {"label": "Copilot 独立集（可选）", "outbound": "proxy", "enabled": false, "files": ["copilot-domain"]}, {"label": "Github 代理", "outbound": "proxy", "enabled": true, "files": ["github-process", "github-domain"]}]};
+const el = document.getElementById('groups');
+DATA.groups.forEach((g, i) => {
+  const div = document.createElement('div');
+  div.className = 'item';
+  const cls = g.outbound === 'direct' ? 'direct' : '';
+  div.innerHTML = `<label><input type="checkbox" data-i="${i}" ${g.enabled ? 'checked' : ''}>
+    ${g.label}</label><span class="out ${cls}">${g.outbound}</span>
+    <span class="hint">${g.files.join(' / ')}</span>`;
+  el.appendChild(div);
+});
+function baseUrl() {
+  const cdn = document.querySelector('input[name=src]:checked').value === 'cdn';
+  return cdn
+    ? `https://cdn.jsdelivr.net/gh/${DATA.repo}@${DATA.branch}/srs/`
+    : `https://raw.githubusercontent.com/${DATA.repo}/${DATA.branch}/srs/`;
+}
+function buildJson() {
+  const base = baseUrl();
+  const entries = [];
+  let idx = 0;
+  document.querySelectorAll('input[data-i]:checked').forEach(cb => {
+    const g = DATA.groups[+cb.dataset.i];
+    entries.push({ "1": idx++, "2": true, "3": g.label,
+      "4": g.outbound === 'proxy' ? 0 : 1,
+      "5": g.files.map(f => base + f + '.srs') });
+  });
+  entries.push({ "1": idx++, "2": true, "3": "builtin:bypassLan" });
+  entries.push({ "1": idx++, "2": false, "3": "builtin:systemDirect" });
+  entries.push({ "1": idx++, "2": false, "3": "builtin:blockAds" });
+  entries.push({ "1": idx++, "2": true, "3": "builtin:bypassRegion" });
+  return JSON.stringify({ "1": entries }, null, 2);
+}
+function copyJson() {
+  const text = buildJson();
+  document.getElementById('out').value = text;
+  navigator.clipboard.writeText(text).then(
+    () => alert('已复制，可在 Hiddify「从剪贴板导入规则」中使用'),
+    () => { document.getElementById('out').select(); alert('自动复制失败，请手动复制文本框内容'); });
+}
+function downloadJson() {
+  const blob = new Blob([buildJson()], { type: 'application/json' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'hiddify-rules.json';
+  a.click();
+}
+</script>
+</body>
+</html>

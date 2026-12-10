@@ -1,0 +1,556 @@
+{
+  "route": {
+    "rule_set": [
+      {
+        "type": "remote",
+        "tag": "mihomo-lan-domain",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/lan-domain.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-lan-ip",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/lan-ip.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-youtube-process",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/youtube-process.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-youtube-domain",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/youtube-domain.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-gemini-process",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/gemini-process.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-gemini-domain",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/gemini-domain.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-ytmusic-process",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/ytmusic-process.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-ytmusic-domain",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/ytmusic-domain.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-spotify-process",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/spotify-process.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-spotify-domain",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/spotify-domain.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-spotify-ip",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/spotify-ip.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-google-process",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/google-process.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-google-domain",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/google-domain.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-google-ip",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/google-ip.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-apple-process",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/apple-process.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-apple-domain",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/apple-domain.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-apple-ip",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/apple-ip.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-netflix-process",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/netflix-process.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-netflix-domain",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/netflix-domain.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-netflix-ip",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/netflix-ip.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-disney-process",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/disney-process.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-disney-domain",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/disney-domain.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-emby-process",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/emby-process.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-emby-domain",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/emby-domain.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-tiktok-process",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/tiktok-process.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-tiktok-domain",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/tiktok-domain.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-telegram-process",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/telegram-process.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-telegram-domain",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/telegram-domain.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-telegram-ip",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/telegram-ip.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-instagram-process",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/instagram-process.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-instagram-domain",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/instagram-domain.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-whatsapp-process",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/whatsapp-process.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-whatsapp-domain",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/whatsapp-domain.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-muse-process",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/muse-process.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-muse-domain",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/muse-domain.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-meta-process",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/meta-process.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-meta-domain",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/meta-domain.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-meta-ip",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/meta-ip.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-grok-process",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/grok-process.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-grok-domain",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/grok-domain.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-twitter-process",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/twitter-process.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-twitter-domain",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/twitter-domain.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-twitter-ip",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/twitter-ip.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-ai-process",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/ai-process.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-ai-domain",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/ai-domain.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-ai-ip",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/ai-ip.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-domestic-direct-process",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/domestic-direct-process.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-domestic-direct-domain",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/domestic-direct-domain.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-domestic-direct-ip",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/domestic-direct-ip.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-copilot-domain",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/copilot-domain.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-github-process",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/github-process.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-github-domain",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/github-domain.srs",
+        "update_interval": "1d"
+      }
+    ],
+    "rules": [
+      {
+        "rule_set": [
+          "mihomo-lan-domain",
+          "mihomo-lan-ip"
+        ],
+        "action": "route",
+        "outbound": "direct"
+      },
+      {
+        "rule_set": [
+          "mihomo-youtube-process",
+          "mihomo-youtube-domain"
+        ],
+        "action": "route",
+        "outbound": "proxy"
+      },
+      {
+        "rule_set": [
+          "mihomo-gemini-process",
+          "mihomo-gemini-domain"
+        ],
+        "action": "route",
+        "outbound": "proxy"
+      },
+      {
+        "rule_set": [
+          "mihomo-ytmusic-process",
+          "mihomo-ytmusic-domain"
+        ],
+        "action": "route",
+        "outbound": "proxy"
+      },
+      {
+        "rule_set": [
+          "mihomo-spotify-process",
+          "mihomo-spotify-domain",
+          "mihomo-spotify-ip"
+        ],
+        "action": "route",
+        "outbound": "proxy"
+      },
+      {
+        "rule_set": [
+          "mihomo-google-process",
+          "mihomo-google-domain",
+          "mihomo-google-ip"
+        ],
+        "action": "route",
+        "outbound": "proxy"
+      },
+      {
+        "rule_set": [
+          "mihomo-apple-process",
+          "mihomo-apple-domain",
+          "mihomo-apple-ip"
+        ],
+        "action": "route",
+        "outbound": "proxy"
+      },
+      {
+        "rule_set": [
+          "mihomo-netflix-process",
+          "mihomo-netflix-domain",
+          "mihomo-netflix-ip"
+        ],
+        "action": "route",
+        "outbound": "proxy"
+      },
+      {
+        "rule_set": [
+          "mihomo-disney-process",
+          "mihomo-disney-domain"
+        ],
+        "action": "route",
+        "outbound": "proxy"
+      },
+      {
+        "rule_set": [
+          "mihomo-emby-process",
+          "mihomo-emby-domain"
+        ],
+        "action": "route",
+        "outbound": "proxy"
+      },
+      {
+        "rule_set": [
+          "mihomo-tiktok-process",
+          "mihomo-tiktok-domain"
+        ],
+        "action": "route",
+        "outbound": "proxy"
+      },
+      {
+        "rule_set": [
+          "mihomo-telegram-process",
+          "mihomo-telegram-domain",
+          "mihomo-telegram-ip"
+        ],
+        "action": "route",
+        "outbound": "proxy"
+      },
+      {
+        "rule_set": [
+          "mihomo-instagram-process",
+          "mihomo-instagram-domain"
+        ],
+        "action": "route",
+        "outbound": "proxy"
+      },
+      {
+        "rule_set": [
+          "mihomo-whatsapp-process",
+          "mihomo-whatsapp-domain"
+        ],
+        "action": "route",
+        "outbound": "proxy"
+      },
+      {
+        "rule_set": [
+          "mihomo-muse-process",
+          "mihomo-muse-domain"
+        ],
+        "action": "route",
+        "outbound": "proxy"
+      },
+      {
+        "rule_set": [
+          "mihomo-meta-process",
+          "mihomo-meta-domain",
+          "mihomo-meta-ip"
+        ],
+        "action": "route",
+        "outbound": "proxy"
+      },
+      {
+        "rule_set": [
+          "mihomo-grok-process",
+          "mihomo-grok-domain"
+        ],
+        "action": "route",
+        "outbound": "proxy"
+      },
+      {
+        "rule_set": [
+          "mihomo-twitter-process",
+          "mihomo-twitter-domain",
+          "mihomo-twitter-ip"
+        ],
+        "action": "route",
+        "outbound": "proxy"
+      },
+      {
+        "rule_set": [
+          "mihomo-ai-process",
+          "mihomo-ai-domain",
+          "mihomo-ai-ip"
+        ],
+        "action": "route",
+        "outbound": "proxy"
+      },
+      {
+        "rule_set": [
+          "mihomo-domestic-direct-process",
+          "mihomo-domestic-direct-domain",
+          "mihomo-domestic-direct-ip"
+        ],
+        "action": "route",
+        "outbound": "direct"
+      },
+      {
+        "rule_set": [
+          "mihomo-copilot-domain"
+        ],
+        "action": "route",
+        "outbound": "proxy"
+      },
+      {
+        "rule_set": [
+          "mihomo-github-process",
+          "mihomo-github-domain"
+        ],
+        "action": "route",
+        "outbound": "proxy"
+      }
+    ]
+  }
+}
