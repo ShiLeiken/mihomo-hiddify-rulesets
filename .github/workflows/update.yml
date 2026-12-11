@@ -2,8 +2,9 @@ name: Update rule sets
 
 on:
   schedule:
-    # 每天 08:23（北京时间），在上游 08:00 每日巡检之后
-    - cron: '23 0 * * *'
+    # 每天两班：08:23 与 20:23（北京时间），主班在上游 08:00 巡检之后，
+    # 晚班兜底，防单次计划任务被高负载丢弃后整天不更新
+    - cron: '23 0,12 * * *'
   workflow_dispatch:
   push:
     branches: [main]
