@@ -4,7 +4,11 @@
     {
       "domain": [
         "ai.google.dev",
+        "aicode.clients.google.com",
+        "aicode.clients6.google.com",
+        "alkalicore-pa.clients.google.com",
         "alkalicore-pa.clients6.google.com",
+        "alkalimakersuite-pa.clients.google.com",
         "alkalimakersuite-pa.clients6.google.com",
         "antigravity-pa.googleapis.com",
         "antigravity.googleapis.com",
@@ -18,6 +22,7 @@
         "geminiweb-pa.clients6.google.com",
         "notebooklm-pa.googleapis.com",
         "notebooklm.googleapis.com",
+        "webchannel-alkalimakersuite-pa.clients.google.com",
         "webchannel-alkalimakersuite-pa.clients6.google.com"
       ],
       "domain_suffix": [
