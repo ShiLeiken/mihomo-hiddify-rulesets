@@ -59,7 +59,8 @@
         "labs.google",
         "opal.google",
         "ai.studio",
-        "gemma.ai"
+        "gemma.ai",
+        "g.ai"
       ],
       "domain_keyword": [
         "antigravity"
