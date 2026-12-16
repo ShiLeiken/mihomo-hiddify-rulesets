@@ -225,7 +225,8 @@
       "4": 0,
       "5": [
         "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/github-process.srs",
-        "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/github-domain.srs"
+        "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/github-domain.srs",
+        "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/github-ip.srs"
       ]
     },
     {

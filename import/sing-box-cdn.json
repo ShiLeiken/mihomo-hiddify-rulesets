@@ -364,6 +364,13 @@
         "format": "binary",
         "url": "https://cdn.jsdelivr.net/gh/ShiLeiken/mihomo-hiddify-rulesets@release/srs/github-domain.srs",
         "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "mihomo-github-ip",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/ShiLeiken/mihomo-hiddify-rulesets@release/srs/github-ip.srs",
+        "update_interval": "1d"
       }
     ],
     "rules": [
@@ -546,7 +553,8 @@
       {
         "rule_set": [
           "mihomo-github-process",
-          "mihomo-github-domain"
+          "mihomo-github-domain",
+          "mihomo-github-ip"
         ],
         "action": "route",
         "outbound": "proxy"
