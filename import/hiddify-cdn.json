@@ -91,7 +91,8 @@
       "4": 0,
       "5": [
         "https://cdn.jsdelivr.net/gh/ShiLeiken/mihomo-hiddify-rulesets@release/srs/disney-process.srs",
-        "https://cdn.jsdelivr.net/gh/ShiLeiken/mihomo-hiddify-rulesets@release/srs/disney-domain.srs"
+        "https://cdn.jsdelivr.net/gh/ShiLeiken/mihomo-hiddify-rulesets@release/srs/disney-domain.srs",
+        "https://cdn.jsdelivr.net/gh/ShiLeiken/mihomo-hiddify-rulesets@release/srs/disney-ip.srs"
       ]
     },
     {

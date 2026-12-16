@@ -4,9 +4,11 @@
     {
       "process_name": [
         "ai.character.app",
+        "ai.leonardo.leonardo",
         "ai.mainfunc.genspark",
         "ai.mistral.chat",
         "ai.perplexity.app.android",
+        "com.adobe.firefly",
         "com.aisense.otter",
         "com.anthropic.claude",
         "com.microsoft.copilot",
@@ -15,6 +17,7 @@
         "com.replit.app",
         "com.runwayml.prod",
         "com.suno.android",
+        "io.elevenlabs.coreapp",
         "io.elevenlabs.readerapp",
         "tech.butterfly.app"
       ]
@@ -22,9 +25,11 @@
     {
       "package_name": [
         "ai.character.app",
+        "ai.leonardo.leonardo",
         "ai.mainfunc.genspark",
         "ai.mistral.chat",
         "ai.perplexity.app.android",
+        "com.adobe.firefly",
         "com.aisense.otter",
         "com.anthropic.claude",
         "com.microsoft.copilot",
@@ -33,6 +38,7 @@
         "com.replit.app",
         "com.runwayml.prod",
         "com.suno.android",
+        "io.elevenlabs.coreapp",
         "io.elevenlabs.readerapp",
         "tech.butterfly.app"
       ]

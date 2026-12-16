@@ -157,6 +157,13 @@
       },
       {
         "type": "remote",
+        "tag": "mihomo-disney-ip",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/ShiLeiken/mihomo-hiddify-rulesets@release/srs/disney-ip.srs",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
         "tag": "mihomo-emby-process",
         "format": "binary",
         "url": "https://cdn.jsdelivr.net/gh/ShiLeiken/mihomo-hiddify-rulesets@release/srs/emby-process.srs",
@@ -445,7 +452,8 @@
       {
         "rule_set": [
           "mihomo-disney-process",
-          "mihomo-disney-domain"
+          "mihomo-disney-domain",
+          "mihomo-disney-ip"
         ],
         "action": "route",
         "outbound": "proxy"

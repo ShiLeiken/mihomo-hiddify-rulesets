@@ -3,9 +3,14 @@
   "rules": [
     {
       "domain_suffix": [
+        "cursor-cdn.com",
         "grokipedia.com",
+        "cursorapi.com",
+        "cursorvm.com",
         "grokbot.com",
+        "cursor.com",
         "grok.x.com",
+        "cursor.sh",
         "grok.com",
         "x.ai"
       ]

@@ -4,6 +4,11 @@
     {
       "domain": [
         "music.youtube.com"
+      ],
+      "domain_suffix": [
+        "googlevideo.com",
+        "ggpht.com",
+        "ytimg.com"
       ]
     }
   ]

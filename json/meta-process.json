@@ -14,7 +14,9 @@
         "com.instagram.lite",
         "com.oculus.twilight",
         "com.whatsapp",
-        "com.whatsapp.w4b"
+        "com.whatsapp.w4b",
+        "WhatsApp",
+        "WhatsApp.exe"
       ]
     },
     {
@@ -30,7 +32,9 @@
         "com.instagram.lite",
         "com.oculus.twilight",
         "com.whatsapp",
-        "com.whatsapp.w4b"
+        "com.whatsapp.w4b",
+        "WhatsApp",
+        "WhatsApp.exe"
       ]
     }
   ]

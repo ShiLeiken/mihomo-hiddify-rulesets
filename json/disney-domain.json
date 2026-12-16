@@ -3,6 +3,7 @@
   "rules": [
     {
       "domain": [
+        "disney.my.sentry.io",
         "live-mediashield-ava-hulustream-com.akamaized.net"
       ],
       "domain_suffix": [
@@ -92,7 +93,6 @@
         "nomadlandmovie.ch",
         "thisispolaris.com",
         "watchdisneyfe.com",
-        "disney.sentry.io",
         "disneyaulani.com",
         "disneyiejobs.com",
         "disneyjunior.com",
@@ -104,7 +104,6 @@
         "starwarskids.com",
         "abc-studios.com",
         "abc7chicago.com",
-        "bam.nr-data.net",
         "disney-asia.com",
         "disney-plus.net",
         "disneyarena.com",

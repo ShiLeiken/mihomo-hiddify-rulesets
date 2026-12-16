@@ -5,14 +5,18 @@
       "process_name": [
         "ai.x.grok",
         "com.twitter.android",
-        "com.x.android.lite"
+        "com.x.android.lite",
+        "Cursor",
+        "Cursor.exe"
       ]
     },
     {
       "package_name": [
         "ai.x.grok",
         "com.twitter.android",
-        "com.x.android.lite"
+        "com.x.android.lite",
+        "Cursor",
+        "Cursor.exe"
       ]
     }
   ]

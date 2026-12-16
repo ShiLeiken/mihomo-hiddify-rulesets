@@ -91,7 +91,8 @@
       "4": 0,
       "5": [
         "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/disney-process.srs",
-        "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/disney-domain.srs"
+        "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/disney-domain.srs",
+        "https://raw.githubusercontent.com/ShiLeiken/mihomo-hiddify-rulesets/release/srs/disney-ip.srs"
       ]
     },
     {

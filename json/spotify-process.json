@@ -8,7 +8,9 @@
         "com.spotify.s4a",
         "com.spotify.tv.android",
         "com.whosampled",
-        "fm.anchor.android"
+        "fm.anchor.android",
+        "Spotify",
+        "Spotify.exe"
       ]
     },
     {
@@ -18,7 +20,9 @@
         "com.spotify.s4a",
         "com.spotify.tv.android",
         "com.whosampled",
-        "fm.anchor.android"
+        "fm.anchor.android",
+        "Spotify",
+        "Spotify.exe"
       ]
     }
   ]

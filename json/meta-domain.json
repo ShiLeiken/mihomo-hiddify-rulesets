@@ -80,7 +80,6 @@
         "facebooksupplier.com",
         "facebookswagemea.com",
         "facebookvacation.com",
-        "fbcdn-a.akamaihd.net",
         "friendfeed-media.com",
         "instagramhilecim.com",
         "instagramizlenme.com",
@@ -199,7 +198,6 @@
         "bookstagram.com",
         "careersatfb.com",
         "celebgramme.com",
-        "crowdtangle.com",
         "dotfacebook.com",
         "dotfacebook.net",
         "expresswifi.com",
@@ -465,7 +463,6 @@
         "facebok.com",
         "facebol.com",
         "faceboo.com",
-        "facebook.br",
         "facebook.ca",
         "facebook.cc",
         "facebook.hu",
@@ -540,7 +537,6 @@
         "flow.dev",
         "flow.org",
         "hhvm.com",
-        "igtv.com",
         "meta.com",
         "vibes.ai",
         "klik.me",
@@ -556,12 +552,6 @@
         "ig.me",
         "wa.me",
         "m.me"
-      ],
-      "domain_keyword": [
-        "facebook",
-        "fbcdn",
-        "instagram",
-        "whatsapp"
       ]
     }
   ]

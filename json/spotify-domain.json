@@ -11,7 +11,6 @@
       "domain_suffix": [
         "heads4-ak-spotify-com.akamaized.net",
         "audio-ak-spotify-com.akamaized.net",
-        "spotify-com.akamaized.net",
         "spotify.com.edgesuite.net",
         "spotify-everywhere.com",
         "spotifyforvendors.com",
@@ -37,9 +36,6 @@
         "pscdn.co",
         "spoti.fi",
         "scdn.co"
-      ],
-      "domain_keyword": [
-        "spotify"
       ]
     }
   ]

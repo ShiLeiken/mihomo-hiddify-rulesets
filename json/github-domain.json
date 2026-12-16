@@ -3,11 +3,8 @@
   "rules": [
     {
       "domain": [
-        "copilot-proxy.githubusercontent.com",
-        "copilot-telemetry-service.githubusercontent.com",
-        "copilot-telemetry.githubusercontent.com",
-        "copilot-workspace.githubnext.com",
         "copilotprodattachments.blob.core.windows.net",
+        "github-api.arkoselabs.com",
         "github-cloud.s3.amazonaws.com",
         "github-production-release-asset-2e65be.s3.amazonaws.com",
         "github-production-repository-file-5c1aeb.s3.amazonaws.com",
@@ -66,14 +63,11 @@
         "github.com",
         "github.dev",
         "github.ai",
-        "github.io",
         "npmjs.com",
         "npmjs.org",
         "repo.new",
-        "atom.io",
         "ghcr.io",
         "ghe.com",
-        "git.io",
         "gh.io"
       ]
     }

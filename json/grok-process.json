@@ -3,12 +3,16 @@
   "rules": [
     {
       "process_name": [
-        "ai.x.grok"
+        "ai.x.grok",
+        "Cursor",
+        "Cursor.exe"
       ]
     },
     {
       "package_name": [
-        "ai.x.grok"
+        "ai.x.grok",
+        "Cursor",
+        "Cursor.exe"
       ]
     }
   ]

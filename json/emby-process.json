@@ -3,10 +3,7 @@
   "rules": [
     {
       "process_name": [
-        "com.attempt.afusekt",
         "com.mb.android",
-        "com.oumi.utility.media.hub",
-        "com.riri.finflow",
         "EmbyClientWinUI.exe",
         "EmbyServer.exe",
         "tv.emby.embyatv"
@@ -14,10 +11,7 @@
     },
     {
       "package_name": [
-        "com.attempt.afusekt",
         "com.mb.android",
-        "com.oumi.utility.media.hub",
-        "com.riri.finflow",
         "EmbyClientWinUI.exe",
         "EmbyServer.exe",
         "tv.emby.embyatv"

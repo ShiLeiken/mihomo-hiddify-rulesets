@@ -9,6 +9,7 @@
       "domain_suffix": [
         "telegramdownload.com",
         "cdn-telegram.org",
+        "telegram-cdn.org",
         "quiz.directory",
         "telegram.space",
         "toncenter.com",
@@ -18,6 +19,7 @@
         "telegram.dog",
         "telegram.org",
         "contest.com",
+        "nicegram.me",
         "telegram.me",
         "telegra.ph",
         "telesco.pe",
@@ -28,10 +30,6 @@
         "tg.dev",
         "tx.me",
         "t.me"
-      ],
-      "domain_keyword": [
-        "nicegram",
-        "telegram"
       ]
     }
   ]

@@ -3,6 +3,7 @@
   "rules": [
     {
       "domain": [
+        "grazie.aws.intellij.net",
         "http-intake.logs.us5.datadoghq.com",
         "o1158394.ingest.us.sentry.io",
         "o207216.ingest.sentry.io",
@@ -23,8 +24,8 @@
         "coderabbit.gallery.vsassets.io",
         "openai.com.cdn.cloudflare.net",
         "openaiapi-site.azureedge.net",
+        "chatgpt.turn.livekit.cloud",
         "elevenlabsusercontent.com",
-        "gateway.ai.cloudflare.com",
         "modelcontextprotocol.com",
         "modelcontextprotocol.net",
         "modelcontextprotocol.org",
@@ -39,10 +40,8 @@
         "claudemcpcontent.com",
         "claudemcpclient.com",
         "openaicom.imgix.net",
-        "host.livekit.cloud",
         "oaiusercontent.com",
         "replicate.delivery",
-        "turn.livekit.cloud",
         "chatbotclaude.com",
         "claudeacademy.com",
         "comfyregistry.org",
@@ -54,7 +53,6 @@
         "augmentcode.com",
         "claudepages.dev",
         "codeiumdata.com",
-        "copilot-stg.com",
         "sourcegraph.com",
         "spicywriter.com",
         "undetectable.ai",
@@ -70,6 +68,7 @@
         "oaistatsig.com",
         "perplexity.com",
         "plannotator.ai",
+        "windsurf.build",
         "anthropic.com",
         "coderabbit.ai",
         "deepinfra.com",
@@ -86,7 +85,6 @@
         "replicate.com",
         "searchgpt.com",
         "waifulabs.com",
-        "ai.azure.com",
         "antspace.dev",
         "character.ai",
         "chatgpt.site",
@@ -114,6 +112,7 @@
         "claude.site",
         "clipdrop.co",
         "codeium.com",
+        "comfyci.org",
         "copilot.com",
         "genspark.ai",
         "ideogram.ai",
@@ -127,6 +126,7 @@
         "opencode.ai",
         "replika.com",
         "tabnine.com",
+        "talkai.info",
         "together.ai",
         "typesafe.ai",
         "claude.app",
@@ -208,11 +208,6 @@
         "v0.dev",
         "hf.co",
         "pi.ai"
-      ],
-      "domain_keyword": [
-        "anthropic",
-        "claude",
-        "openai"
       ]
     }
   ]

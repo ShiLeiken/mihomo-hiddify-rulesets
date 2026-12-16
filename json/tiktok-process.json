@@ -28,33 +28,6 @@
         "com.zhiliaoapp.musically",
         "com.zhiliaoapp.musically.go"
       ]
-    },
-    {
-      "type": "logical",
-      "mode": "and",
-      "rules": [
-        {
-          "type": "logical",
-          "mode": "or",
-          "rules": [
-            {
-              "process_name": [
-                "com.zhiliaoapp.musically"
-              ]
-            },
-            {
-              "package_name": [
-                "com.zhiliaoapp.musically"
-              ]
-            }
-          ]
-        },
-        {
-          "domain_suffix": [
-            "pstatp.com"
-          ]
-        }
-      ]
     }
   ]
 }
