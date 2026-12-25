@@ -6,7 +6,8 @@
         "com.whatsapp",
         "com.whatsapp.w4b",
         "WhatsApp",
-        "WhatsApp.exe"
+        "WhatsApp.exe",
+        "WhatsApp.Root.exe"
       ]
     },
     {
@@ -14,7 +15,8 @@
         "com.whatsapp",
         "com.whatsapp.w4b",
         "WhatsApp",
-        "WhatsApp.exe"
+        "WhatsApp.exe",
+        "WhatsApp.Root.exe"
       ]
     }
   ]

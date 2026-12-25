@@ -3,11 +3,13 @@
   "rules": [
     {
       "process_name": [
+        "com.facebook.aura",
         "com.facebook.stella"
       ]
     },
     {
       "package_name": [
+        "com.facebook.aura",
         "com.facebook.stella"
       ]
     }

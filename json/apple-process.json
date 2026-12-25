@@ -4,7 +4,6 @@
     {
       "process_name": [
         "AppleMusic.exe",
-        "ApplePhotoStreams.exe",
         "AppleTV.exe",
         "com.apple.android.music",
         "com.apple.android.music.classical",
@@ -30,7 +29,6 @@
     {
       "package_name": [
         "AppleMusic.exe",
-        "ApplePhotoStreams.exe",
         "AppleTV.exe",
         "com.apple.android.music",
         "com.apple.android.music.classical",

@@ -3,6 +3,7 @@
   "rules": [
     {
       "process_name": [
+        "com.facebook.aura",
         "com.facebook.katana",
         "com.facebook.lite",
         "com.facebook.orca",
@@ -16,11 +17,13 @@
         "com.whatsapp",
         "com.whatsapp.w4b",
         "WhatsApp",
-        "WhatsApp.exe"
+        "WhatsApp.exe",
+        "WhatsApp.Root.exe"
       ]
     },
     {
       "package_name": [
+        "com.facebook.aura",
         "com.facebook.katana",
         "com.facebook.lite",
         "com.facebook.orca",
@@ -34,7 +37,8 @@
         "com.whatsapp",
         "com.whatsapp.w4b",
         "WhatsApp",
-        "WhatsApp.exe"
+        "WhatsApp.exe",
+        "WhatsApp.Root.exe"
       ]
     }
   ]

@@ -3,7 +3,9 @@
   "rules": [
     {
       "domain": [
-        "google-ohttp-relay-safebrowsing.fastly-edge.com"
+        "google-ohttp-relay-safebrowsing.fastly-edge.com",
+        "www.destinationurl.com",
+        "www.pxcc.com"
       ],
       "domain_suffix": [
         "googleacquisitionmigration.com",
@@ -40,7 +42,6 @@
         "stxmosquitoproject.net",
         "stxmosquitoproject.org",
         "verilylifesciences.com",
-        "www.destinationurl.com",
         "adwords-community.com",
         "chromeexperiments.com",
         "digitalassetlinks.org",
@@ -422,7 +423,6 @@
         "womenwill.id",
         "womenwill.in",
         "womenwill.mx",
-        "www.pxcc.com",
         "xn--qcka1pmc",
         "youtubego.id",
         "youtubego.in",
@@ -772,6 +772,7 @@
         "web.dev",
         "xplr.co",
         "youtube",
+        "ai.dev",
         "api.ai",
         "chrome",
         "g.page",
@@ -793,7 +794,11 @@
         "gbiz",
         "goog",
         "guge",
-        "gle"
+        "gle",
+        "looker.com",
+        "mandiant.com",
+        "virustotal.com",
+        "wiz.io"
       ]
     }
   ]
