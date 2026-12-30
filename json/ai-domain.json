@@ -41,6 +41,7 @@
         "openaifoundation.org",
         "claudemcpclient.com",
         "openaicom.imgix.net",
+        "lovableproject.com",
         "oaiusercontent.com",
         "replicate.delivery",
         "chatbotclaude.com",
@@ -120,7 +121,6 @@
         "leonardo.ai",
         "lmstudio.ai",
         "lovable.dev",
-        "lovableproject.com",
         "lumalabs.ai",
         "manus.space",
         "novelai.net",
@@ -178,6 +178,8 @@
         "cody.dev",
         "d-id.com",
         "devin.ai",
+        "flova.ai",
+        "flova.tv",
         "groq.com",
         "hf.space",
         "kiro.dev",
@@ -209,9 +211,7 @@
         "v0.app",
         "v0.dev",
         "hf.co",
-        "pi.ai",
-        "flova.ai",
-        "flova.tv"
+        "pi.ai"
       ]
     }
   ]
